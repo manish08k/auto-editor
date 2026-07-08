@@ -1,0 +1,14 @@
+hs_automation_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/automation/BeatDetector.cpp \
+	/Users/manish/Downloads/highh-studio/automation/BeatDetector.h \
+	/Users/manish/Downloads/highh-studio/automation/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/automation/RuleEngine.cpp \
+	/Users/manish/Downloads/highh-studio/automation/RuleEngine.h \
+	/Users/manish/Downloads/highh-studio/automation/RuleParser.cpp \
+	/Users/manish/Downloads/highh-studio/automation/RuleParser.h \
+	/Users/manish/Downloads/highh-studio/automation/RuleTypes.h \
+	/Users/manish/Downloads/highh-studio/automation/SceneDetector.cpp \
+	/Users/manish/Downloads/highh-studio/automation/SceneDetector.h \
+	/Users/manish/Downloads/highh-studio/automation/SilenceDetector.cpp \
+	/Users/manish/Downloads/highh-studio/automation/SilenceDetector.h \
+	/opt/homebrew/bin/cmake

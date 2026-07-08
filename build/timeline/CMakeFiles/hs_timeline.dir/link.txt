@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_timeline.a CMakeFiles/hs_timeline.dir/hs_timeline_autogen/mocs_compilation.cpp.o CMakeFiles/hs_timeline.dir/Track.cpp.o CMakeFiles/hs_timeline.dir/Timeline.cpp.o CMakeFiles/hs_timeline.dir/CommandStack.cpp.o
+/usr/bin/ranlib libhs_timeline.a

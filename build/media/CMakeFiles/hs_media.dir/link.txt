@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_media.a CMakeFiles/hs_media.dir/hs_media_autogen/mocs_compilation.cpp.o CMakeFiles/hs_media.dir/MediaImporter.cpp.o CMakeFiles/hs_media.dir/MediaProbe.cpp.o
+/usr/bin/ranlib libhs_media.a

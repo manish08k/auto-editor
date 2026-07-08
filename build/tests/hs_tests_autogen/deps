@@ -1,0 +1,18 @@
+hs_tests_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/tests/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/tests/test_keyframe.cpp \
+	/Users/manish/Downloads/highh-studio/tests/test_rule_parser.cpp \
+	/Users/manish/Downloads/highh-studio/tests/test_timeline.cpp \
+	/opt/homebrew/lib/cmake/GTest/GTestConfig.cmake \
+	/opt/homebrew/lib/cmake/GTest/GTestConfigVersion.cmake \
+	/opt/homebrew/lib/cmake/GTest/GTestTargets-release.cmake \
+	/opt/homebrew/lib/cmake/GTest/GTestTargets.cmake \
+	/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake \
+	/opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake \
+	/opt/homebrew/share/cmake/Modules/CheckIncludeFileCXX.cmake \
+	/opt/homebrew/share/cmake/Modules/CheckLibraryExists.cmake \
+	/opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake \
+	/opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake \
+	/opt/homebrew/share/cmake/Modules/FindThreads.cmake \
+	/opt/homebrew/share/cmake/Modules/GoogleTest.cmake \
+	/opt/homebrew/bin/cmake

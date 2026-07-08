@@ -1,0 +1,11 @@
+hs_timeline_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/timeline/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/timeline/Clip.h \
+	/Users/manish/Downloads/highh-studio/timeline/CommandStack.cpp \
+	/Users/manish/Downloads/highh-studio/timeline/CommandStack.h \
+	/Users/manish/Downloads/highh-studio/timeline/Keyframe.h \
+	/Users/manish/Downloads/highh-studio/timeline/Timeline.cpp \
+	/Users/manish/Downloads/highh-studio/timeline/Timeline.h \
+	/Users/manish/Downloads/highh-studio/timeline/Track.cpp \
+	/Users/manish/Downloads/highh-studio/timeline/Track.h \
+	/opt/homebrew/bin/cmake

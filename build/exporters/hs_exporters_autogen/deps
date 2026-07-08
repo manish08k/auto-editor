@@ -1,0 +1,5 @@
+hs_exporters_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/exporters/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/exporters/ExportProfile.cpp \
+	/Users/manish/Downloads/highh-studio/exporters/ExportProfile.h \
+	/opt/homebrew/bin/cmake

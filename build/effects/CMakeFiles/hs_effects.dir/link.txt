@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_effects.a CMakeFiles/hs_effects.dir/hs_effects_autogen/mocs_compilation.cpp.o CMakeFiles/hs_effects.dir/EffectRegistry.cpp.o CMakeFiles/hs_effects.dir/BlurEffect.cpp.o CMakeFiles/hs_effects.dir/ColorCorrectionEffect.cpp.o CMakeFiles/hs_effects.dir/VignetteEffect.cpp.o
+/usr/bin/ranlib libhs_effects.a

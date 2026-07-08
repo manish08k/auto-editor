@@ -1,0 +1,14 @@
+-rootPath
+/Users/manish/Downloads/highh-studio/app
+-cmake-output
+-output-file
+/Users/manish/Downloads/highh-studio/build/app/.qt/qml_imports/HighhStudio_conf.cmake
+-importPath
+/Users/manish/Downloads/highh-studio/build/app
+-importPath
+/Users/manish/Downloads/highh-studio/build/app/HighhStudioApp
+-importPath
+/opt/homebrew/opt/qt/share/qt/qml
+-qrcFiles
+/Users/manish/Downloads/highh-studio/build/app/.qt/rcc/qmake_HighhStudioApp.qrc
+/Users/manish/Downloads/highh-studio/build/app/.qt/rcc/HighhStudio_raw_qml_0.qrc

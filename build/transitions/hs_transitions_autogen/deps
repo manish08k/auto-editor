@@ -1,0 +1,8 @@
+hs_transitions_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/transitions/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/transitions/DissolveTransition.cpp \
+	/Users/manish/Downloads/highh-studio/transitions/DissolveTransition.h \
+	/Users/manish/Downloads/highh-studio/transitions/FadeTransition.cpp \
+	/Users/manish/Downloads/highh-studio/transitions/FadeTransition.h \
+	/Users/manish/Downloads/highh-studio/transitions/ITransition.h \
+	/opt/homebrew/bin/cmake

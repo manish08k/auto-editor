@@ -1,0 +1,301 @@
+Start testing: Jul 08 17:12 IST
+----------------------------------------------------------
+1/11 Testing: Track.ClipAtFindsCorrectClip
+1/11 Test: Track.ClipAtFindsCorrectClip
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=Track.ClipAtFindsCorrectClip" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"Track.ClipAtFindsCorrectClip" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = Track.ClipAtFindsCorrectClip
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Track
+[ RUN      ] Track.ClipAtFindsCorrectClip
+[       OK ] Track.ClipAtFindsCorrectClip (0 ms)
+[----------] 1 test from Track (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Track.ClipAtFindsCorrectClip" end time: Jul 08 17:12 IST
+"Track.ClipAtFindsCorrectClip" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/11 Testing: Track.SplitClipAtDividesDurationCorrectly
+2/11 Test: Track.SplitClipAtDividesDurationCorrectly
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=Track.SplitClipAtDividesDurationCorrectly" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"Track.SplitClipAtDividesDurationCorrectly" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = Track.SplitClipAtDividesDurationCorrectly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Track
+[ RUN      ] Track.SplitClipAtDividesDurationCorrectly
+[2026-07-08 17:12:14.263] [info] Split clip 'a' at 400000us
+[       OK ] Track.SplitClipAtDividesDurationCorrectly (1 ms)
+[----------] 1 test from Track (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"Track.SplitClipAtDividesDurationCorrectly" end time: Jul 08 17:12 IST
+"Track.SplitClipAtDividesDurationCorrectly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/11 Testing: Track.RippleDeleteShiftsSubsequentClips
+3/11 Test: Track.RippleDeleteShiftsSubsequentClips
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=Track.RippleDeleteShiftsSubsequentClips" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"Track.RippleDeleteShiftsSubsequentClips" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = Track.RippleDeleteShiftsSubsequentClips
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Track
+[ RUN      ] Track.RippleDeleteShiftsSubsequentClips
+[       OK ] Track.RippleDeleteShiftsSubsequentClips (0 ms)
+[----------] 1 test from Track (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"Track.RippleDeleteShiftsSubsequentClips" end time: Jul 08 17:12 IST
+"Track.RippleDeleteShiftsSubsequentClips" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/11 Testing: Timeline.DurationMicrosReflectsLongestTrack
+4/11 Test: Timeline.DurationMicrosReflectsLongestTrack
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=Timeline.DurationMicrosReflectsLongestTrack" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"Timeline.DurationMicrosReflectsLongestTrack" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = Timeline.DurationMicrosReflectsLongestTrack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Timeline
+[ RUN      ] Timeline.DurationMicrosReflectsLongestTrack
+[       OK ] Timeline.DurationMicrosReflectsLongestTrack (0 ms)
+[----------] 1 test from Timeline (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"Timeline.DurationMicrosReflectsLongestTrack" end time: Jul 08 17:12 IST
+"Timeline.DurationMicrosReflectsLongestTrack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/11 Testing: RuleParser.ParsesSilenceCutRule
+5/11 Test: RuleParser.ParsesSilenceCutRule
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=RuleParser.ParsesSilenceCutRule" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"RuleParser.ParsesSilenceCutRule" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleParser.ParsesSilenceCutRule
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleParser
+[ RUN      ] RuleParser.ParsesSilenceCutRule
+[       OK ] RuleParser.ParsesSilenceCutRule (0 ms)
+[----------] 1 test from RuleParser (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"RuleParser.ParsesSilenceCutRule" end time: Jul 08 17:12 IST
+"RuleParser.ParsesSilenceCutRule" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/11 Testing: RuleParser.ParsesTransitionRuleWithStringArg
+6/11 Test: RuleParser.ParsesTransitionRuleWithStringArg
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=RuleParser.ParsesTransitionRuleWithStringArg" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"RuleParser.ParsesTransitionRuleWithStringArg" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleParser.ParsesTransitionRuleWithStringArg
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleParser
+[ RUN      ] RuleParser.ParsesTransitionRuleWithStringArg
+[       OK ] RuleParser.ParsesTransitionRuleWithStringArg (0 ms)
+[----------] 1 test from RuleParser (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"RuleParser.ParsesTransitionRuleWithStringArg" end time: Jul 08 17:12 IST
+"RuleParser.ParsesTransitionRuleWithStringArg" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/11 Testing: RuleParser.ParsesMultipleRulesInSequence
+7/11 Test: RuleParser.ParsesMultipleRulesInSequence
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=RuleParser.ParsesMultipleRulesInSequence" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"RuleParser.ParsesMultipleRulesInSequence" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleParser.ParsesMultipleRulesInSequence
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleParser
+[ RUN      ] RuleParser.ParsesMultipleRulesInSequence
+[       OK ] RuleParser.ParsesMultipleRulesInSequence (0 ms)
+[----------] 1 test from RuleParser (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"RuleParser.ParsesMultipleRulesInSequence" end time: Jul 08 17:12 IST
+"RuleParser.ParsesMultipleRulesInSequence" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/11 Testing: RuleParser.RejectsUnknownMetric
+8/11 Test: RuleParser.RejectsUnknownMetric
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=RuleParser.RejectsUnknownMetric" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"RuleParser.RejectsUnknownMetric" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = RuleParser.RejectsUnknownMetric
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RuleParser
+[ RUN      ] RuleParser.RejectsUnknownMetric
+[       OK ] RuleParser.RejectsUnknownMetric (0 ms)
+[----------] 1 test from RuleParser (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"RuleParser.RejectsUnknownMetric" end time: Jul 08 17:12 IST
+"RuleParser.RejectsUnknownMetric" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/11 Testing: KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes
+9/11 Test: KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KeyframeTrack
+[ RUN      ] KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes
+[       OK ] KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes (0 ms)
+[----------] 1 test from KeyframeTrack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes" end time: Jul 08 17:12 IST
+"KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/11 Testing: KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe
+10/11 Test: KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KeyframeTrack
+[ RUN      ] KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe
+[       OK ] KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe (0 ms)
+[----------] 1 test from KeyframeTrack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe" end time: Jul 08 17:12 IST
+"KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/11 Testing: KeyframeTrack.HoldInterpolationDoesNotInterpolate
+11/11 Test: KeyframeTrack.HoldInterpolationDoesNotInterpolate
+Command: "/Users/manish/Downloads/highh-studio/build/tests/hs_tests" "--gtest_filter=KeyframeTrack.HoldInterpolationDoesNotInterpolate" "--gtest_also_run_disabled_tests"
+Directory: /Users/manish/Downloads/highh-studio/build/tests
+"KeyframeTrack.HoldInterpolationDoesNotInterpolate" start time: Jul 08 17:12 IST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = KeyframeTrack.HoldInterpolationDoesNotInterpolate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from KeyframeTrack
+[ RUN      ] KeyframeTrack.HoldInterpolationDoesNotInterpolate
+[       OK ] KeyframeTrack.HoldInterpolationDoesNotInterpolate (0 ms)
+[----------] 1 test from KeyframeTrack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"KeyframeTrack.HoldInterpolationDoesNotInterpolate" end time: Jul 08 17:12 IST
+"KeyframeTrack.HoldInterpolationDoesNotInterpolate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 08 17:12 IST

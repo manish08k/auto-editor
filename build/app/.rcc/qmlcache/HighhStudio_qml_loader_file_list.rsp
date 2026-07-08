@@ -1,0 +1,9 @@
+--resource
+/Users/manish/Downloads/highh-studio/build/app/.qt/rcc/qmake_HighhStudioApp.qrc
+--resource
+/Users/manish/Downloads/highh-studio/build/app/.qt/rcc/HighhStudio_raw_qml_0.qrc
+/HighhStudioApp/qml/Main.qml
+/HighhStudioApp/qml/Timeline.qml
+/HighhStudioApp/qml/PreviewPanel.qml
+/HighhStudioApp/qml/MediaBin.qml
+/HighhStudioApp/qml/InspectorPanel.qml

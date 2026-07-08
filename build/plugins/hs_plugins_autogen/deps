@@ -1,0 +1,6 @@
+hs_plugins_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/plugins/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/plugins/IPlugin.h \
+	/Users/manish/Downloads/highh-studio/plugins/PluginManager.cpp \
+	/Users/manish/Downloads/highh-studio/plugins/PluginManager.h \
+	/opt/homebrew/bin/cmake

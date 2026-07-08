@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_playback.a CMakeFiles/hs_playback.dir/hs_playback_autogen/mocs_compilation.cpp.o CMakeFiles/hs_playback.dir/PlaybackEngine.cpp.o CMakeFiles/hs_playback.dir/FrameDecoder.cpp.o
+/usr/bin/ranlib libhs_playback.a

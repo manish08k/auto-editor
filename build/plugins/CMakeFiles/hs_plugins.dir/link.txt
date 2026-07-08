@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_plugins.a CMakeFiles/hs_plugins.dir/hs_plugins_autogen/mocs_compilation.cpp.o CMakeFiles/hs_plugins.dir/PluginManager.cpp.o
+/usr/bin/ranlib libhs_plugins.a

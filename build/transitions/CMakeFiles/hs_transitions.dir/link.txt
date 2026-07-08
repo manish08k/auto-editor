@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_transitions.a CMakeFiles/hs_transitions.dir/hs_transitions_autogen/mocs_compilation.cpp.o CMakeFiles/hs_transitions.dir/FadeTransition.cpp.o CMakeFiles/hs_transitions.dir/DissolveTransition.cpp.o
+/usr/bin/ranlib libhs_transitions.a

@@ -1,0 +1,7 @@
+hs_renderer_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/renderer/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/renderer/RenderEngine.cpp \
+	/Users/manish/Downloads/highh-studio/renderer/RenderEngine.h \
+	/Users/manish/Downloads/highh-studio/renderer/RenderQueue.cpp \
+	/Users/manish/Downloads/highh-studio/renderer/RenderQueue.h \
+	/opt/homebrew/bin/cmake

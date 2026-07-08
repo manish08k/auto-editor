@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_renderer.a CMakeFiles/hs_renderer.dir/hs_renderer_autogen/mocs_compilation.cpp.o CMakeFiles/hs_renderer.dir/RenderEngine.cpp.o CMakeFiles/hs_renderer.dir/RenderQueue.cpp.o
+/usr/bin/ranlib libhs_renderer.a

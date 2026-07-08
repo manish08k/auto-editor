@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/HighhStudioApp">/Users/manish/Downloads/highh-studio/build/app/HighhStudioApp</file>
+
+  </qresource>
+</RCC>

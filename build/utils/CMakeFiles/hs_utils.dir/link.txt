@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_utils.a CMakeFiles/hs_utils.dir/hs_utils_autogen/mocs_compilation.cpp.o CMakeFiles/hs_utils.dir/Logger.cpp.o
+/usr/bin/ranlib libhs_utils.a

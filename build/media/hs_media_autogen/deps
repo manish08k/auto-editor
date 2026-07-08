@@ -1,0 +1,8 @@
+hs_media_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/media/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/media/MediaClip.h \
+	/Users/manish/Downloads/highh-studio/media/MediaImporter.cpp \
+	/Users/manish/Downloads/highh-studio/media/MediaImporter.h \
+	/Users/manish/Downloads/highh-studio/media/MediaProbe.cpp \
+	/Users/manish/Downloads/highh-studio/media/MediaProbe.h \
+	/opt/homebrew/bin/cmake

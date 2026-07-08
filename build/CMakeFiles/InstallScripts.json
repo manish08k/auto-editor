@@ -1,0 +1,20 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/manish/Downloads/highh-studio/build/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/utils/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/media/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/timeline/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/playback/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/effects/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/transitions/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/renderer/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/automation/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/exporters/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/plugins/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/engine/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/app/cmake_install.cmake",
+		"/Users/manish/Downloads/highh-studio/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

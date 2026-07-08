@@ -1,0 +1,7 @@
+hs_engine_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/engine/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/engine/ProjectManager.cpp \
+	/Users/manish/Downloads/highh-studio/engine/ProjectManager.h \
+	/Users/manish/Downloads/highh-studio/engine/SettingsManager.cpp \
+	/Users/manish/Downloads/highh-studio/engine/SettingsManager.h \
+	/opt/homebrew/bin/cmake

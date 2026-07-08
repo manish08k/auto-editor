@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_engine.a CMakeFiles/hs_engine.dir/hs_engine_autogen/mocs_compilation.cpp.o CMakeFiles/hs_engine.dir/ProjectManager.cpp.o CMakeFiles/hs_engine.dir/SettingsManager.cpp.o
+/usr/bin/ranlib libhs_engine.a

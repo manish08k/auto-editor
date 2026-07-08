@@ -1,0 +1,7 @@
+hs_playback_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/playback/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/playback/FrameDecoder.cpp \
+	/Users/manish/Downloads/highh-studio/playback/FrameDecoder.h \
+	/Users/manish/Downloads/highh-studio/playback/PlaybackEngine.cpp \
+	/Users/manish/Downloads/highh-studio/playback/PlaybackEngine.h \
+	/opt/homebrew/bin/cmake

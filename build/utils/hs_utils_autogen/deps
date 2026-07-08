@@ -1,0 +1,6 @@
+hs_utils_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/utils/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/utils/Logger.cpp \
+	/Users/manish/Downloads/highh-studio/utils/Logger.h \
+	/Users/manish/Downloads/highh-studio/utils/Result.h \
+	/opt/homebrew/bin/cmake

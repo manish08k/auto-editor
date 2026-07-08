@@ -1,0 +1,14 @@
+-I
+/Users/manish/Downloads/highh-studio/build/app
+-I
+/Users/manish/Downloads/highh-studio/build/app/HighhStudioApp
+-I
+/Users/manish/Downloads/highh-studio/build/app
+-I
+/opt/homebrew/opt/qt/share/qt/qml
+--resource
+/Users/manish/Downloads/highh-studio/build/app/.qt/rcc/qmake_HighhStudioApp.qrc
+--resource
+/Users/manish/Downloads/highh-studio/build/app/.qt/rcc/HighhStudio_raw_qml_0.qrc
+--module
+HighhStudioApp

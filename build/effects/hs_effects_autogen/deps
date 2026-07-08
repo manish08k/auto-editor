@@ -1,0 +1,12 @@
+hs_effects_autogen/timestamp: \
+	/Users/manish/Downloads/highh-studio/effects/BlurEffect.cpp \
+	/Users/manish/Downloads/highh-studio/effects/BlurEffect.h \
+	/Users/manish/Downloads/highh-studio/effects/CMakeLists.txt \
+	/Users/manish/Downloads/highh-studio/effects/ColorCorrectionEffect.cpp \
+	/Users/manish/Downloads/highh-studio/effects/ColorCorrectionEffect.h \
+	/Users/manish/Downloads/highh-studio/effects/EffectRegistry.cpp \
+	/Users/manish/Downloads/highh-studio/effects/EffectRegistry.h \
+	/Users/manish/Downloads/highh-studio/effects/IEffect.h \
+	/Users/manish/Downloads/highh-studio/effects/VignetteEffect.cpp \
+	/Users/manish/Downloads/highh-studio/effects/VignetteEffect.h \
+	/opt/homebrew/bin/cmake

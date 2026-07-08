@@ -1,0 +1,12 @@
+Track.ClipAtFindsCorrectClip 1 0.0776467
+Track.SplitClipAtDividesDurationCorrectly 1 0.0571982
+Track.RippleDeleteShiftsSubsequentClips 1 0.0551343
+Timeline.DurationMicrosReflectsLongestTrack 1 0.0553448
+RuleParser.ParsesSilenceCutRule 1 0.0557105
+RuleParser.ParsesTransitionRuleWithStringArg 1 0.0566698
+RuleParser.ParsesMultipleRulesInSequence 1 0.0552955
+RuleParser.RejectsUnknownMetric 1 0.0574508
+KeyframeTrack.InterpolatesLinearlyBetweenTwoKeyframes 1 0.0570086
+KeyframeTrack.ClampsBeforeFirstAndAfterLastKeyframe 1 0.0568878
+KeyframeTrack.HoldInterpolationDoesNotInterpolate 1 0.0573166
+---

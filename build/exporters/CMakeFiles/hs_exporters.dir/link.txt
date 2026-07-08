@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_exporters.a CMakeFiles/hs_exporters.dir/hs_exporters_autogen/mocs_compilation.cpp.o CMakeFiles/hs_exporters.dir/ExportProfile.cpp.o
+/usr/bin/ranlib libhs_exporters.a

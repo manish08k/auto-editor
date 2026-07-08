@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhs_automation.a CMakeFiles/hs_automation.dir/hs_automation_autogen/mocs_compilation.cpp.o CMakeFiles/hs_automation.dir/RuleParser.cpp.o CMakeFiles/hs_automation.dir/RuleEngine.cpp.o CMakeFiles/hs_automation.dir/SceneDetector.cpp.o CMakeFiles/hs_automation.dir/SilenceDetector.cpp.o CMakeFiles/hs_automation.dir/BeatDetector.cpp.o
+/usr/bin/ranlib libhs_automation.a

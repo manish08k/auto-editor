@@ -1,0 +1,85 @@
+{
+  "tests": 11,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Track",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ClipAtFindsCorrectClip",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_timeline.cpp",
+          "line": 18
+        },
+        {
+          "name": "SplitClipAtDividesDurationCorrectly",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_timeline.cpp",
+          "line": 35
+        },
+        {
+          "name": "RippleDeleteShiftsSubsequentClips",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_timeline.cpp",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "name": "Timeline",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "DurationMicrosReflectsLongestTrack",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_timeline.cpp",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "name": "RuleParser",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "ParsesSilenceCutRule",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_rule_parser.cpp",
+          "line": 6
+        },
+        {
+          "name": "ParsesTransitionRuleWithStringArg",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_rule_parser.cpp",
+          "line": 18
+        },
+        {
+          "name": "ParsesMultipleRulesInSequence",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_rule_parser.cpp",
+          "line": 28
+        },
+        {
+          "name": "RejectsUnknownMetric",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_rule_parser.cpp",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "name": "KeyframeTrack",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "InterpolatesLinearlyBetweenTwoKeyframes",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_keyframe.cpp",
+          "line": 6
+        },
+        {
+          "name": "ClampsBeforeFirstAndAfterLastKeyframe",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_keyframe.cpp",
+          "line": 16
+        },
+        {
+          "name": "HoldInterpolationDoesNotInterpolate",
+          "file": "\/Users\/manish\/Downloads\/highh-studio\/tests\/test_keyframe.cpp",
+          "line": 25
+        }
+      ]
+    }
+  ]
+}

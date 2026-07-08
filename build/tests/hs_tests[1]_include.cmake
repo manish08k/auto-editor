@@ -1,0 +1,5 @@
+if(EXISTS "/Users/manish/Downloads/highh-studio/build/tests/hs_tests[1]_tests.cmake")
+  include("/Users/manish/Downloads/highh-studio/build/tests/hs_tests[1]_tests.cmake")
+else()
+  add_test(hs_tests_NOT_BUILT hs_tests_NOT_BUILT)
+endif()

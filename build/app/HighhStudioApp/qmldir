@@ -1,0 +1,10 @@
+module HighhStudioApp
+typeinfo HighhStudio.qmltypes
+prefer :/HighhStudioApp/
+Main 1.0 qml/Main.qml
+Timeline 1.0 qml/Timeline.qml
+PreviewPanel 1.0 qml/PreviewPanel.qml
+MediaBin 1.0 qml/MediaBin.qml
+InspectorPanel 1.0 qml/InspectorPanel.qml
+depends QtQuick
+
